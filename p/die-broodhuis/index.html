@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#2b1b12">
+<title>SAMPLE | Die Broodhuis | Sourdough bakery, Porterville | LaafWeb</title>
+<meta name="description" content="Sample website preview made by LaafWeb for Die Broodhuis, a sourdough bakery at 48 Voortrekker Street, Porterville. Not the real Die Broodhuis website.">
+<meta property="og:title" content="SAMPLE | Die Broodhuis, Porterville">
+<meta property="og:description" content="Free sample website preview for Die Broodhuis. Not published and not the real website.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232b1b12'/%3E%3Cpath d='M18 62c0-20 14-32 32-32s32 12 32 32z' fill='%23d9a441'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/hero-boule.webp" as="image" type="image/webp">
+<link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/hanken-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Die Broodhuis","description":"Sourdough bakery in Porterville, Western Cape.","telephone":"+27721391472","address":{"@type":"PostalAddress","streetAddress":"48 Voortrekker Street","addressLocality":"Porterville","postalCode":"6810","addressCountry":"ZA"},"sameAs":["https://www.facebook.com/DieBroodhuis"]}
+</script>
+<style>
+@font-face{font-family:"Fraunces";src:url(assets/fonts/fraunces-latin.woff2) format("woff2");font-weight:500 700;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(assets/fonts/hanken-latin.woff2) format("woff2");font-weight:400 700;font-display:swap}
+
+:root{
+  --flour:#f6f0e4;      /* page ground */
+  --paper:#fffaf0;      /* raised surfaces */
+  --ink:#2b1b12;        /* crust-dark text + dark sections */
+  --crust:#8a4220;      /* accent 1: baked crust (buttons, links) */
+  --starter:#d9a441;    /* accent 2: starter ochre (marks, highlights on dark) */
+  --muted:#6a5646;
+  --line:#e0d3bd;
+  --wa:#1f7a45;
+  --lw-h:40px;
+  --s1:4px;--s2:8px;--s3:16px;--s4:24px;--s5:40px;--s6:64px;--s7:96px;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--flour);padding-top:var(--lw-h);padding-bottom:64px;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--crust)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:var(--lw-h);background:#fff;color:#000;padding:12px 16px;z-index:3000}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--starter);outline-offset:3px}
+
+/* LaafWeb sample-site banner (shared tooling) */
+.lw-banner{position:fixed;top:0;left:0;right:0;height:var(--lw-h);z-index:2000;display:flex;align-items:center;justify-content:center;gap:12px;padding:0 14px;background:#111;color:#fff;font:600 13px/1.2 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;border-bottom:2px solid #ffc83d;letter-spacing:.01em;text-align:center}
+.lw-banner .lw-badge{background:#ffc83d;color:#111;border-radius:4px;padding:3px 7px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;white-space:nowrap}
+.lw-banner strong{color:#ffc83d;font-weight:800}
+.lw-banner .lw-cta{color:#111;background:#fff;border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+.lw-banner .lw-cta:hover{background:#ffc83d}
+@media(max-width:720px){.lw-banner .lw-cta{display:none}.lw-banner{font-size:12px;gap:8px;padding:0 8px}}
+@media(max-width:380px){.lw-banner .lw-badge{display:none}}
+
+/* header */
+header.top{border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:68px;gap:var(--s3)}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.3rem;letter-spacing:-.01em;text-decoration:none;color:var(--ink)}
+.brand i{font-style:normal;color:var(--crust)}
+.lang{display:flex;gap:6px}
+.lang button{font:700 .8rem var(--sans);min-width:44px;min-height:44px;border-radius:99px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--flour)}
+
+/* hero */
+.hero{padding:var(--s5) 0 var(--s6)}
+.hero-grid{display:grid;gap:var(--s5);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:.82rem;letter-spacing:.09em;text-transform:uppercase;color:var(--crust)}
+.kick::before{content:"";width:28px;height:2px;background:var(--crust)}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.4rem,9vw,4.6rem);line-height:1.02;letter-spacing:-.025em;margin:var(--s3) 0 var(--s3);max-width:12em;text-wrap:balance}
+h1 em{font-style:italic;font-weight:500;color:var(--crust)}
+.lead{font-size:1.15rem;max-width:34em;color:#47362a}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:56px;padding:0 28px;border-radius:14px;font-weight:700;font-size:1.05rem;text-decoration:none;border:2px solid transparent;transition:transform .18s ease-out,background-color .18s ease-out}
+.btn:active{transform:scale(.98)}
+.btns .btn{flex:1 1 220px}
+@media(min-width:900px){.btns .btn{flex:0 0 auto}}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:#18633a}
+.btn-call{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-call:hover{background:var(--ink);color:var(--flour)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:var(--s4);font-size:.95rem;color:var(--muted);list-style:none;padding:0}
+.facts li{display:flex;gap:8px;align-items:baseline}
+.facts b{color:var(--ink);font-weight:700}
+.arch{margin:0;max-width:440px}
+.arch .frame{border-radius:999px 999px 18px 18px;overflow:hidden;aspect-ratio:1/1;background:var(--line);box-shadow:0 1px 0 var(--line),0 24px 48px -24px rgba(43,27,18,.45)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.arch figcaption{margin-top:10px;font-size:.8rem;color:var(--muted);max-width:30em}
+.stock-tag{display:inline-block;background:#fff7d6;color:#5a4a00;border:1px dashed #c9b54a;border-radius:6px;font-weight:700;font-size:.72rem;padding:2px 8px;margin-right:6px}
+
+/* sections */
+section{padding:var(--s6) 0}
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.8rem,5.5vw,2.8rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:var(--s3);text-wrap:balance}
+.sub{color:var(--muted);max-width:38em;margin-bottom:var(--s4)}
+.tag{display:inline-block;background:#fff7d6;color:#5a4a00;border:1px dashed #c9b54a;border-radius:6px;font-size:.78rem;font-weight:700;padding:3px 9px;margin-bottom:var(--s3)}
+
+/* how we bake: numbered, not icon cards */
+.method{background:var(--ink);color:var(--flour)}
+.method .kick{color:var(--starter)}
+.method .kick::before{background:var(--starter)}
+.method h2{color:#fff}
+.steps{list-style:none;padding:0;margin-top:var(--s5);display:grid;gap:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:56px 1fr;gap:var(--s3);padding:var(--s4) 0;border-top:1px solid rgba(246,240,228,.2)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:var(--serif);font-size:1.6rem;color:var(--starter);line-height:1.2}
+.steps h3{font-family:var(--serif);font-size:1.35rem;font-weight:700;margin-bottom:4px}
+.steps p{color:#d9cdb8;max-width:34em}
+.src-note{margin-top:var(--s4);font-size:.82rem;color:#b9ab94}
+
+/* menu sample */
+.menu-grid{display:grid;gap:var(--s5);align-items:start}
+.board{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:var(--s4)}
+.board h3{font-family:var(--serif);font-size:1.25rem;margin-bottom:var(--s2)}
+.row{display:flex;justify-content:space-between;gap:var(--s3);padding:14px 0;border-top:1px dashed var(--line)}
+.row:first-of-type{border-top:0}
+.row strong{display:block}
+.row small{color:var(--muted)}
+.row .ph{color:#7a6a00;background:#fff7d6;border:1px dashed #c9b54a;border-radius:6px;padding:2px 8px;font-size:.85rem;font-weight:600;white-space:nowrap;align-self:flex-start}
+.crumb{margin:0}
+.crumb img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.crumb figcaption{margin-top:8px;font-size:.8rem;color:var(--muted)}
+
+/* visit */
+.visit{background:var(--paper);border-block:1px solid var(--line)}
+.visit-grid{display:grid;gap:var(--s5)}
+.addr{font-family:var(--serif);font-size:1.5rem;line-height:1.25;margin:var(--s2) 0 var(--s3)}
+.hours{width:100%;border-collapse:collapse;margin:var(--s3) 0}
+.hours th,.hours td{text-align:left;padding:11px 0;border-top:1px solid var(--line);font-weight:500}
+.hours td{text-align:right}
+.hours tr:last-child th,.hours tr:last-child td{border-bottom:1px solid var(--line)}
+.hours .ok{font-weight:700}
+.hours .tbc{color:#7a6a00}
+.mapbtn{margin-top:var(--s2)}
+.note{font-size:.88rem;color:var(--muted);max-width:34em}
+
+/* contact */
+.contact{background:var(--crust);color:#fff6e8}
+.contact h2{color:#fff}
+.contact .sub{color:#f3dcc4}
+.cgrid{display:grid;gap:12px;margin-top:var(--s4)}
+.cbox{display:flex;flex-direction:column;gap:2px;padding:18px 20px;border-radius:14px;background:rgba(43,27,18,.28);color:#fff;text-decoration:none;min-height:44px}
+.cbox:hover{background:rgba(43,27,18,.45)}
+.cbox small{font-size:.8rem;color:#f3dcc4;letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+.cbox strong{font-size:1.25rem}
+.contact .btn-wa{background:#fff;color:#18633a}
+.contact .btn-wa:hover{background:#f6f0e4}
+
+footer{padding:var(--s5) 0 var(--s6);font-size:.88rem;color:var(--muted)}
+footer .lw-sample-note{margin:0 0 var(--s4);padding:16px 18px;border:1px dashed #c9a21d;border-radius:10px;background:rgba(255,200,61,.12);color:var(--ink);line-height:1.5}
+.credits{font-size:.82rem}
+.credits a{color:var(--crust);text-decoration:underline}
+
+/* sticky action bar (mobile) */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:1500;display:flex;box-shadow:0 -8px 24px -12px rgba(43,27,18,.4)}
+.bar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:58px;font-weight:700;text-decoration:none;font-size:1.02rem}
+.bar .w{background:var(--wa);color:#fff}
+.bar .c{background:var(--ink);color:#fff}
+
+/* entrance: one orchestrated hero reveal, transform+opacity only */
+@media(prefers-reduced-motion:no-preference){
+  .rise{opacity:0;transform:translateY(14px);animation:rise .5s cubic-bezier(.2,.7,.2,1) forwards}
+  .rise.d1{animation-delay:.08s}.rise.d2{animation-delay:.16s}.rise.d3{animation-delay:.24s}
+  @keyframes rise{to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+@media(min-width:720px){
+  .wrap{padding:0 32px}
+  .cgrid{grid-template-columns:repeat(3,1fr)}
+  .steps li{grid-template-columns:80px 1fr}
+}
+@media(min-width:900px){
+  body{padding-bottom:0}
+  .bar{display:none}
+  .hero{padding:var(--s6) 0 var(--s7)}
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:var(--s6)}
+  .arch{max-width:none}
+  .arch .frame{aspect-ratio:4/5}
+  .menu-grid{grid-template-columns:1.1fr .9fr;gap:var(--s6)}
+  .visit-grid{grid-template-columns:1fr 1fr;gap:var(--s6)}
+  section{padding:var(--s7) 0}
+  .steps{grid-template-columns:repeat(3,1fr);column-gap:var(--s5)}
+  .steps li{grid-template-columns:1fr;border-top:1px solid rgba(246,240,228,.3)}
+  .steps li::before{font-size:2.2rem}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="lw-banner" role="note">
+  <span class="lw-badge" data-af="Voorbeeld" data-en="Sample">Sample</span>
+  <span><strong data-af="VOORSKOU" data-en="PREVIEW">PREVIEW</strong> <span data-af="· nie die regte Die Broodhuis-webwerf nie" data-en="· not the real Die Broodhuis website">· not the real Die Broodhuis website</span></span>
+  <a class="lw-cta" href="https://wa.me/27636691391?text=Hi%20LaafWeb%2C%20I%20saw%20the%20sample%20preview%20for%20Die%20Broodhuis%20and%20have%20a%20question." data-af="Vrae? WhatsApp LaafWeb" data-en="Questions? WhatsApp LaafWeb">Questions? WhatsApp LaafWeb</a>
+</div>
+
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top">Die <i>Broodhuis</i></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" id="bAf" aria-pressed="false" aria-label="Afrikaans">AF</button>
+      <button type="button" id="bEn" aria-pressed="true" aria-label="English">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kick rise" data-af="Suurdeegbakkery · Porterville" data-en="Sourdough bakery · Porterville">Sourdough bakery · Porterville</span>
+        <h1 class="rise d1"><span data-af="Brood wat jou nie sleg laat voel nie." data-en="Bread that doesn't make you feel bad.">Bread that doesn't make you feel bad.</span></h1>
+        <p class="lead rise d2" data-af="Suurdeegbrood, op die natuurlike manier gerys. Eenvoudige, goeie bestanddele en baie geduld. Welkom by Die Broodhuis, Voortrekkerstraat 48, Porterville." data-en="Sourdough, risen the natural way. Simple, good ingredients and a lot of patience. Welcome to Die Broodhuis at 48 Voortrekker Street, Porterville.">Sourdough, risen the natural way. Simple, good ingredients and a lot of patience. Welcome to Die Broodhuis at 48 Voortrekker Street, Porterville.</p>
+        <div class="btns rise d3">
+          <a class="btn btn-wa" data-wa href="https://wa.me/27721391472"><span data-af="WhatsApp ons" data-en="WhatsApp us">WhatsApp us</span></a>
+          <a class="btn btn-call" href="tel:+27721391472"><span data-af="Bel" data-en="Call">Call</span> 072 139 1472</a>
+        </div>
+        <ul class="facts rise d3">
+          <li><b data-af="Adres" data-en="Find us">Find us</b> 48 Voortrekker Street, Porterville</li>
+          <li><b data-af="Woensdag" data-en="Wednesday">Wednesday</b> 7:30 – 15:30 <span data-af="(bevestig)" data-en="(to confirm)">(to confirm)</span></li>
+        </ul>
+      </div>
+      <figure class="arch rise d2">
+        <div class="frame"><img src="assets/hero-boule.webp" width="1400" height="933" alt="A round sourdough-style loaf with a deeply browned, scored crust, on a counter. Stock photo, not Die Broodhuis's own bread." fetchpriority="high"></div>
+        <figcaption><span class="stock-tag" data-af="STOKFOTO" data-en="STOCK PHOTO">STOCK PHOTO</span><span data-af="Plekhouer. Nie Die Broodhuis se eie brood nie; Ivan se eie foto's kom hier. Foto: Ben Stein op Unsplash." data-en="Placeholder, not Die Broodhuis's own bread. Ivan's own photos go here. Photo: Ben Stein on Unsplash.">Placeholder, not Die Broodhuis's own bread. Ivan's own photos go here. Photo: Ben Stein on Unsplash.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section class="method" aria-labelledby="h-bake">
+    <div class="wrap">
+      <span class="kick" data-af="Hoe ons bak" data-en="How we bake">How we bake</span>
+      <h2 id="h-bake" data-af="Eenvoudig. Stadig. Voedsaam." data-en="Simple. Slow. Nourishing.">Simple. Slow. Nourishing.</h2>
+      <ol class="steps">
+        <li><div><h3 data-af="Natuurlike suurdeeg" data-en="A natural sourdough leaven">A natural sourdough leaven</h3><p data-af="Suurdeeg is 'n natuurlike manier om brood te laat rys." data-en="Sourdough is a natural way of leavening bread.">Sourdough is a natural way of leavening bread.</p></div></li>
+        <li><div><h3 data-af="Min bestanddele, goeie gehalte" data-en="Few ingredients, good quality">Few ingredients, good quality</h3><p data-af="Eenvoudige maar gehalte bestanddele, sonder om dit ingewikkeld te maak." data-en="Simple but quality ingredients, without making it complicated.">Simple but quality ingredients, without making it complicated.</p></div></li>
+        <li><div><h3 data-af="Baie geduld" data-en="Lots of patience">Lots of patience</h3><p data-af="Tyd gee brood sy geur en maak dit voedsaam en versadigend." data-en="Time is what gives the bread its flavour and makes it nutritious and satiating.">Time is what gives the bread its flavour and makes it nutritious and satiating.</p></div></li>
+      </ol>
+      <p class="src-note" data-af="Die woorde hier kom uit Die Broodhuis se eie Facebook-blad en word saam met Ivan verfyn." data-en="The ideas here come from Die Broodhuis's own Facebook page and will be refined with Ivan.">The ideas here come from Die Broodhuis's own Facebook page and will be refined with Ivan.</p>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-menu">
+    <div class="wrap menu-grid">
+      <div>
+        <span class="tag" data-af="VOORBEELD: Ivan verskaf die regte lys en pryse" data-en="SAMPLE: Ivan supplies the real list and prices">SAMPLE: Ivan supplies the real list and prices</span>
+        <h2 id="h-menu" data-af="Wat uit die oond kom" data-en="Fresh from the oven">Fresh from the oven</h2>
+        <p class="sub" data-af="Hier kan jy elke week wys wat gebak is, sodat mense weet wat om te bestel. Hierdie is net 'n uitleg; niks hier is 'n regte item of prys nie." data-en="Show what has been baked each week so people know what to ask for. This is only a layout; nothing here is a real item or price.">Show what has been baked each week so people know what to ask for. This is only a layout; nothing here is a real item or price.</p>
+        <div class="board">
+          <h3 data-af="Hierdie week se bak" data-en="This week's bake">This week's bake</h3>
+          <div class="row"><div><strong data-af="Suurdeegbrood" data-en="Sourdough bread">Sourdough bread</strong><small data-af="Die kern van Die Broodhuis" data-en="The heart of Die Broodhuis">The heart of Die Broodhuis</small></div><span class="ph" data-af="[prys: Ivan]" data-en="[price: Ivan]">[price: Ivan]</span></div>
+          <div class="row"><div><strong data-af="[Ander brode / rolletjies]" data-en="[Other loaves / rolls]">[Other loaves / rolls]</strong><small data-af="Ivan vul in" data-en="Ivan to fill in">Ivan to fill in</small></div><span class="ph" data-af="[prys: Ivan]" data-en="[price: Ivan]">[price: Ivan]</span></div>
+          <div class="row"><div><strong data-af="[Koffie en drankies, indien beskikbaar]" data-en="[Coffee and drinks, if served]">[Coffee and drinks, if served]</strong><small data-af="Google lys Die Broodhuis as 'koffiewinkel'; Ivan bevestig" data-en="Google lists Die Broodhuis as a 'coffee shop'; Ivan to confirm">Google lists Die Broodhuis as a 'coffee shop'; Ivan to confirm</small></div><span class="ph" data-af="[prys: Ivan]" data-en="[price: Ivan]">[price: Ivan]</span></div>
+        </div>
+      </div>
+      <figure class="crumb">
+        <img src="assets/crumb-board.webp" width="760" height="570" loading="lazy" alt="Sliced rustic bread showing an open crumb on a wooden board. Stock photo, not Die Broodhuis's own bread.">
+        <figcaption><span class="stock-tag" data-af="STOKFOTO" data-en="STOCK PHOTO">STOCK PHOTO</span><span data-af="Plekhouer. Foto: Debbie Widjaja op Unsplash." data-en="Placeholder. Photo: Debbie Widjaja on Unsplash.">Placeholder. Photo: Debbie Widjaja on Unsplash.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="visit" aria-labelledby="h-visit">
+    <div class="wrap visit-grid">
+      <div>
+        <span class="kick" data-af="Besoek ons" data-en="Visit us">Visit us</span>
+        <h2 id="h-visit" data-af="In Voortrekkerstraat, Porterville" data-en="On Voortrekker Street, Porterville">On Voortrekker Street, Porterville</h2>
+        <p class="addr">48 Voortrekker Street<br>Porterville, 6810</p>
+        <a class="btn btn-call mapbtn" href="https://www.google.com/maps/search/?api=1&amp;query=48+Voortrekker+Street+Porterville+6810" rel="noopener"><span data-af="Kry aanwysings" data-en="Get directions">Get directions</span></a>
+      </div>
+      <div>
+        <h3 style="font-family:var(--serif);font-size:1.25rem" data-af="Openingstye" data-en="Opening hours">Opening hours</h3>
+        <table class="hours">
+          <tbody>
+            <tr><th scope="row" data-af="Woensdag" data-en="Wednesday">Wednesday</th><td class="ok">7:30 – 15:30</td></tr>
+            <tr><th scope="row" data-af="Ander dae" data-en="Other days">Other days</th><td class="tbc" data-af="[Ivan bevestig]" data-en="[Ivan to confirm]">[Ivan to confirm]</td></tr>
+          </tbody>
+        </table>
+        <p class="note" data-af="Woensdag se tye kom van die Google-lys en moet deur Ivan bevestig word. Ons wys net tye wat bevestig is." data-en="Wednesday's times come from the Google listing and need Ivan's confirmation. We only publish hours once confirmed.">Wednesday's times come from the Google listing and need Ivan's confirmation. We only publish hours once confirmed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" aria-labelledby="h-contact">
+    <div class="wrap">
+      <h2 id="h-contact" data-af="Bestel of kom groet." data-en="Order, ask or just say hello.">Order, ask or just say hello.</h2>
+      <p class="sub" data-af="Een tik om te WhatsApp of te bel. Vra wat vandag beskikbaar is." data-en="One tap to WhatsApp or call. Ask what is available today.">One tap to WhatsApp or call. Ask what is available today.</p>
+      <div class="btns">
+        <a class="btn btn-wa" data-wa href="https://wa.me/27721391472"><span data-af="WhatsApp ons" data-en="WhatsApp us">WhatsApp us</span></a>
+      </div>
+      <div class="cgrid">
+        <a class="cbox" href="tel:+27721391472"><small data-af="Bel" data-en="Call">Call</small><strong>072 139 1472</strong></a>
+        <a class="cbox" href="https://www.facebook.com/DieBroodhuis" rel="noopener"><small>Facebook</small><strong>Die Broodhuis</strong></a>
+        <div class="cbox"><small data-af="Adres" data-en="Address">Address</small><strong>48 Voortrekker St, Porterville</strong></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="lw-sample-note"><strong data-af="Dit is 'n voorbeeld." data-en="This is a sample.">This is a sample.</strong> <span data-af="LaafWeb het dit gratis gemaak as voorskou vir Die Broodhuis. Dit is nie gepubliseer nie en nie die regte webwerf nie. Feite kom uit Die Broodhuis se openbare Facebook-blad en Google-lys; alles gemerk 'voorbeeld' of 'bevestig' wag vir Ivan." data-en="LaafWeb made this free as a preview for Die Broodhuis. It is not published and not the real website. Facts come from Die Broodhuis's public Facebook page and Google listing; anything marked 'sample' or 'to confirm' is waiting for Ivan.">LaafWeb made this free as a preview for Die Broodhuis. It is not published and not the real website. Facts come from Die Broodhuis's public Facebook page and Google listing; anything marked 'sample' or 'to confirm' is waiting for Ivan.</span> <a href="https://wa.me/27636691391?text=Hi%20LaafWeb%2C%20I%20saw%20the%20sample%20preview%20for%20Die%20Broodhuis%20and%20have%20a%20question." data-af="Vrae? WhatsApp LaafWeb" data-en="Questions? WhatsApp LaafWeb">Questions? WhatsApp LaafWeb</a></p>
+    <p class="credits">Stock photos (placeholders only): <a href="https://unsplash.com/photos/NPYmhef4kX4" rel="noopener">Ben Stein</a>, <a href="https://unsplash.com/photos/H_PXix_4Bwc" rel="noopener">Debbie Widjaja</a> on <a href="https://unsplash.com/" rel="noopener">Unsplash</a>. Fonts: Fraunces and Hanken Grotesk (SIL Open Font Licence).</p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Contact">
+  <a class="w" data-wa href="https://wa.me/27721391472">WhatsApp</a>
+  <a class="c" href="tel:+27721391472" data-af="Bel nou" data-en="Call now">Call now</a>
+</nav>
+
+<script>
+(function(){
+  var M={af:'Hallo Die Broodhuis, ek het julle webwerf-voorbeeld gesien.',en:'Hi Die Broodhuis, I saw your website preview.'};
+  var L='en';
+  try{L=localStorage.getItem('bh_lang')||'en'}catch(e){}
+  function set(l){
+    L=l;try{localStorage.setItem('bh_lang',l)}catch(e){}
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-af]').forEach(function(e){e.textContent=e.getAttribute('data-'+l)});
+    document.getElementById('bAf').setAttribute('aria-pressed',l==='af');
+    document.getElementById('bEn').setAttribute('aria-pressed',l==='en');
+    document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/27721391472?text='+encodeURIComponent(M[l])});
+  }
+  document.getElementById('bAf').addEventListener('click',function(){set('af')});
+  document.getElementById('bEn').addEventListener('click',function(){set('en')});
+  set(L);
+})();
+</script>
+</body>
+</html>
